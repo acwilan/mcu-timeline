@@ -1,0 +1,41 @@
+---
+interface Props {
+  current: 'guide' | 'chronology'
+}
+
+const { current } = Astro.props
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/')
+---
+<nav class="site-nav" aria-label="Timeline views">
+  <div class="wrap">
+    <a href={base} aria-current={current === 'guide' ? 'page' : undefined}>Watch Guide</a>
+    <a href={base + 'chronology/'} aria-current={current === 'chronology' ? 'page' : undefined}>Event Chronology</a>
+  </div>
+</nav>
+
+<style>
+  .site-nav {
+    background: #101218;
+    border-bottom: 1px solid #292c34;
+  }
+
+  .site-nav .wrap {
+    display: flex;
+    gap: clamp(18px, 4vw, 36px);
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 52px;
+    padding: 5px 2px 2px;
+    border-bottom: 3px solid transparent;
+    color: #bcc2ce;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  a:hover, a[aria-current] { color: #fafaff; }
+  a[aria-current] { border-color: var(--red); }
+</style>

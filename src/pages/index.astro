@@ -3,6 +3,7 @@ import { Image } from 'astro:assets'
 import '@fontsource/barlow-condensed/latin-800.css'
 import '@fontsource-variable/dm-sans'
 import '@fontsource/ibm-plex-mono/latin-500.css'
+import SiteNav from '../components/SiteNav.astro'
 import entries from '../catalog.json'
 import hero from '../art/hero.jpg'
 import '../style.css'
@@ -36,6 +37,7 @@ const films = entries.filter(e=>e.format==='Film').length
   <noscript><style is:inline>#total{display:none} body .timeline section[data-only-tv]{display:block} body .timeline li[data-film]{display:flex}</style></noscript>
 </head>
 <body id="top">
+<SiteNav current="guide" />
 <header>
   <Image class="hero" src={hero} width={1920} format="webp" alt="" loading="eager" fetchpriority="high"/>
   <div class="wrap intro">
@@ -100,9 +102,9 @@ const films = entries.filter(e=>e.format==='Film').length
   <p>Independent fan guide. Artwork belongs to its respective owners. Posters via <a href="https://images.metahub.space/poster/medium/tt13968252/img">Metahub</a>, banner via <a href="https://image.tmdb.org/t/p/original/bOGkgRGdhrBYJSLpXaxhXVstddV.jpg">TMDB</a>.</p>
 </footer>
 <script>
-  const toggle = document.querySelector('input')!
+  const toggle = document.querySelector<HTMLInputElement>('.controls input')!
   const bar = document.querySelector('.bar')!
-  const groups = [...document.querySelectorAll('section')].map(section=>{
+  const groups = [...document.querySelectorAll('.timeline section')].map(section=>{
     const rail = section.querySelector('ol')!
     const nav = section.querySelector<HTMLElement>('.nav')!
     const [prev,next] = nav.querySelectorAll('button')

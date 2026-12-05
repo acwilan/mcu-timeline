@@ -1,0 +1,284 @@
+---
+import { Image } from 'astro:assets'
+import '@fontsource/barlow-condensed/latin-800.css'
+import '@fontsource-variable/dm-sans'
+import '@fontsource/ibm-plex-mono/latin-500.css'
+import SiteNav from '../components/SiteNav.astro'
+import { eventCount, sections, titles } from '../chronology.mjs'
+import hero from '../art/hero.jpg'
+import '../style.css'
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0c0e12" />
+  <meta name="description" content="Trace the major events of the Marvel Cinematic Universe by story year, including flashbacks and alternate timelines." />
+  <title>Event Chronology — MCU Timeline</title>
+</head>
+<body id="top">
+<SiteNav current="chronology" />
+<header class="chronology-header">
+  <Image class="hero" src={hero} width={1920} format="webp" alt="" loading="eager" fetchpriority="high" />
+  <div class="wrap intro chronology-intro">
+    <div class="eyebrow">Marvel Cinematic Universe</div>
+    <h1>Event <span>Chronology</span></h1>
+    <p>Follow key moments across films, series, shorts, and specials in story order.</p>
+  </div>
+</header>
+<main>
+  <div class="wrap overview">
+    <p class="spoiler"><strong>Spoiler warning.</strong> Entries reveal major plot points, including endings and credits scenes.</p>
+    <nav class="jump-links" aria-label="Jump to a timeline">
+      {sections.map(({ id, label }) => <a href={'#' + id} data-jump={id}>{label}</a>)}
+    </nav>
+  </div>
+  <div id="event-filter-start"></div>
+  <div class="bar filter-bar" data-event-controls hidden>
+    <div class="wrap filter-layout">
+      <label class="title-filter">
+        <span>Filter by title</span>
+        <select id="event-title" autocomplete="off">
+          <option value="">All titles</option>
+          {titles.map(({ id, title }) => <option value={id}>{title}</option>)}
+        </select>
+      </label>
+      <p role="status" class="event-count" data-event-count>{eventCount} events</p>
+    </div>
+  </div>
+  <div class="wrap chronology" id="chronology-events">
+    {sections.map(({ id, label, worlds }) => (
+      <section class="event-section" id={id} aria-labelledby={id + '-heading'} data-event-section>
+        <h2 id={id + '-heading'}>{label}</h2>
+        {worlds.map(({ name, groups }) => (
+          <div class="event-world" data-event-world={name ?? ''}>
+            {name && <h3 class="world-name">{name}</h3>}
+            {groups.map(({ year, label, events }) => {
+              const YearHeading = name ? 'h4' : 'h3'
+              const outsideTime = id === 'outside-time'
+              const EventHeading = outsideTime ? 'h3' : name ? 'h5' : 'h4'
+
+              return (
+                <div class:list={['event-year', { 'outside-time': outsideTime }]} data-event-year={year ?? 'unknown'}>
+                  {!outsideTime && <YearHeading class="year-marker">{label}</YearHeading>}
+                  <ol class="event-list" role="list">
+                    {events.map(({ id, title, date, productions, productionIds, snippet, sources }) => (
+                      <li class="event-entry" id={id} data-event-titles={productionIds.join(' ')}>
+                        <EventHeading class="event-name">{title}</EventHeading>
+                        <div class="event-meta">
+                          <span class="event-date">{date}</span>
+                          <span>{productions.map(production => production.title).join(' · ')}</span>
+                        </div>
+                        <p>{snippet}</p>
+                        <div class="event-sources">
+                          {sources.map(({ label, url, name }, index) => (
+                            <a href={url} aria-label={name ? label + ' for ' + name : undefined}>
+                              {index > 0 && name ? name : label}
+                            </a>
+                          ))}
+                        </div>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              )
+            })}
+          </div>
+        ))}
+      </section>
+    ))}
+  </div>
+</main>
+<footer class="wrap">
+  <a href="#top">↑ Back to top</a>
+  <p>Dates are in-universe years. An approximate year or range means a placement is inferred. See <a href="https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/">Marvel Studios’ official timeline book</a> and the linked plot and episode references.</p>
+  <p>Independent fan guide. Banner artwork via <a href="https://image.tmdb.org/t/p/original/bOGkgRGdhrBYJSLpXaxhXVstddV.jpg">TMDB</a>.</p>
+</footer>
+<script>
+  const controls = document.querySelector<HTMLElement>('[data-event-controls]')!
+  const select = document.querySelector<HTMLSelectElement>('#event-title')!
+  const count = document.querySelector('[data-event-count]')!
+  const jumpLinks = new Map([...document.querySelectorAll<HTMLAnchorElement>('[data-jump]')]
+    .map(link => [link.dataset.jump, link]))
+  const sections = [...document.querySelectorAll<HTMLElement>('[data-event-section]')].map(section => ({
+    section,
+    worlds: [...section.querySelectorAll<HTMLElement>('[data-event-world]')].map(world => ({
+      world,
+      years: [...world.querySelectorAll<HTMLElement>('[data-event-year]')].map(year => ({
+        year,
+        entries: [...year.querySelectorAll<HTMLElement>('[data-event-titles]')].map(entry => ({
+          entry,
+          titles: entry.dataset.eventTitles!.split(' ')
+        }))
+      }))
+    }))
+  }))
+
+  function filterEvents() {
+    let total = 0
+    for (const { section, worlds } of sections) {
+      for (const { world, years } of worlds) {
+        for (const { year, entries } of years) {
+          let visible = 0
+          for (const { entry, titles } of entries) {
+            entry.hidden = Boolean(select.value) && !titles.includes(select.value)
+            if (!entry.hidden) visible++
+          }
+          year.hidden = visible === 0
+          total += visible
+        }
+        world.hidden = years.every(({ year }) => year.hidden)
+      }
+      section.hidden = worlds.every(({ world }) => world.hidden)
+      jumpLinks.get(section.id)!.hidden = section.hidden
+    }
+    count.textContent = total === 1 ? '1 event' : total + ' events'
+  }
+
+  controls.hidden = false
+  filterEvents()
+  select.addEventListener('change', () => {
+    const wasSticky = controls.getBoundingClientRect().top <= 0
+    filterEvents()
+    if (wasSticky) document.querySelector('#event-filter-start')!.scrollIntoView()
+  })
+  window.addEventListener('pageshow', filterEvents)
+</script>
+<style>
+  .chronology-intro { padding-block: clamp(52px, 8vw, 92px) clamp(42px, 6vw, 72px); }
+  h1 { font-size: clamp(44px, 9vw, 106px); }
+  .chronology-intro p { max-width: 38ch; }
+
+  .overview { padding-block: 6px 26px; }
+  .spoiler {
+    border-left: 2px solid var(--red);
+    padding: 9px 14px;
+    color: #d9dce5;
+    background: #1c151b;
+    font-size: 14px;
+  }
+  .spoiler strong { color: #ff9ba0; }
+  .jump-links { display: flex; flex-wrap: wrap; gap: 2px 20px; margin-top: 10px; }
+  .jump-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 14px;
+    text-underline-offset: 4px;
+  }
+
+  .filter-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 490px) auto;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-block: 10px;
+  }
+  .title-filter { gap: 12px; white-space: nowrap; }
+  select {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    border: 1px solid #4c5160;
+    border-radius: 6px;
+    padding: 8px;
+    color: inherit;
+    background-color: #1b1f28;
+    font: inherit;
+    text-overflow: ellipsis;
+  }
+  .event-count { color: #d3d8e3; font: 12px var(--mono); white-space: nowrap; }
+
+  .chronology { padding-block: 34px 16px; }
+  .event-section { margin-bottom: 46px; scroll-margin-top: 96px; }
+  .event-section > h2 {
+    padding-bottom: 14px;
+    border-bottom: 1px solid #383c49;
+    font-size: clamp(29px, 4vw, 42px);
+  }
+  .world-name {
+    margin: 26px 0 4px;
+    color: #e8eaf1;
+    font-size: clamp(18px, 3vw, 23px);
+  }
+  .event-year {
+    display: grid;
+    grid-template-columns: 134px minmax(0, 1fr);
+    margin-top: 16px;
+  }
+  .year-marker {
+    position: relative;
+    align-self: start;
+    margin: 0;
+    padding: 7px 19px 7px 0;
+    color: #ff9ba0;
+    font: 800 clamp(21px, 3.2vw, 34px)/1 'Barlow Condensed', sans-serif;
+    text-transform: uppercase;
+  }
+  .year-marker::after {
+    position: absolute;
+    top: 18px;
+    right: -4px;
+    z-index: 1;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--red);
+    content: '';
+  }
+  .event-list { margin: 0; padding: 0 0 0 18px; border-left: 1px solid #802830; list-style: none; }
+  .outside-time { display: block; }
+  .event-entry {
+    margin: 0 0 9px;
+    padding: 17px 20px;
+    border: 1px solid #30343e;
+    border-radius: 9px;
+    background: #171a21;
+    scroll-margin-top: 96px;
+    overflow-wrap: anywhere;
+  }
+  .event-entry:last-child { margin-bottom: 0; }
+  .event-entry:target { border-color: var(--red); }
+  .event-name { margin: 0; font-size: clamp(17px, 2.5vw, 23px); line-height: 1.2; letter-spacing: -.02em; }
+  .event-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 12px;
+    row-gap: 2px;
+    margin-block: 5px 8px;
+    color: #d3d8e3;
+    font-size: 13px;
+  }
+  .event-date { color: #ff9ba0; font: 12px var(--mono); }
+  .event-entry p { max-width: 76ch; font-size: 15px; }
+  .event-sources { display: flex; flex-wrap: wrap; gap: 1px 14px; margin-top: 5px; }
+  .event-sources a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 26px;
+    color: #c2c9d8;
+    font-size: 12px;
+    text-underline-offset: 3px;
+  }
+  a:hover { color: #fff; }
+
+  @media (max-width: 600px) {
+    .chronology-intro { padding-top: 100px; }
+    .chronology-header .hero { height: 100%; }
+    .chronology-header::after { background: linear-gradient(0deg, var(--bg) 0%, #0c0e12d9 45%, #0c0e1211); }
+    .filter-layout { row-gap: 4px; }
+    .title-filter { display: grid; grid-template-columns: minmax(0, 1fr); gap: 3px; }
+    .event-count { align-self: end; padding-bottom: 15px; }
+    .event-year { grid-template-columns: minmax(0, 1fr); }
+    .year-marker { padding: 0 0 8px; }
+    .year-marker::after { display: none; }
+    .event-list { padding-left: 9px; }
+    .event-entry { padding: 14px; }
+    .event-entry p { font-size: 14px; }
+  }
+</style>
+</body>
+</html>
