@@ -5,7 +5,9 @@
     "format": "TV series",
     "year": 2025,
     "poster": "13968252.webp",
-    "premise": "Across centuries, Wakandan warriors venture beyond their hidden kingdom to recover vibranium artifacts that have fallen into foreign hands."
+    "premise": "Across centuries, Wakandan warriors venture beyond their hidden kingdom to recover vibranium artifacts that have fallen into foreign hands.",
+    "storyYear": -1260,
+    "setting": "1260 BCE–1896 CE"
   },
   {
     "id": "tt0458339",
@@ -13,7 +15,9 @@
     "format": "Film",
     "year": 2011,
     "poster": "0458339.webp",
-    "premise": "A frail Brooklyn volunteer becomes a super soldier and takes the fight to Hydra on the front lines of World War II."
+    "premise": "A frail Brooklyn volunteer becomes a super soldier and takes the fight to Hydra on the front lines of World War II.",
+    "storyYear": 1943,
+    "setting": "1943–1945"
   },
   {
     "id": "tt3067038",
@@ -21,7 +25,8 @@
     "format": "Short",
     "year": 2013,
     "poster": "3067038.webp",
-    "premise": "Stuck doing desk work after the war, Peggy Carter takes a late-night field assignment into her own hands."
+    "premise": "Stuck doing desk work after the war, Peggy Carter takes a late-night field assignment into her own hands.",
+    "storyYear": 1946
   },
   {
     "id": "tt4154664",
@@ -29,7 +34,8 @@
     "format": "Film",
     "year": 2019,
     "poster": "4154664.webp",
-    "premise": "A Kree warrior crash-lands on Earth in 1995, where a young Nick Fury helps her trace memories of another life."
+    "premise": "A Kree warrior crash-lands on Earth in 1995, where a young Nick Fury helps her trace memories of another life.",
+    "storyYear": 1995
   },
   {
     "id": "tt0371746",
@@ -37,7 +43,8 @@
     "format": "Film",
     "year": 2008,
     "poster": "0371746.webp",
-    "premise": "Captured by militants using his own weapons, industrialist Tony Stark builds an armored escape suit and rethinks his legacy."
+    "premise": "Captured by militants using his own weapons, industrialist Tony Stark builds an armored escape suit and rethinks his legacy.",
+    "storyYear": 2008
   },
   {
     "id": "tt1228705",
@@ -45,7 +52,8 @@
     "format": "Film",
     "year": 2010,
     "poster": "1228705.webp",
-    "premise": "As the government demands his armor, Tony Stark faces a rival inventor with a family grudge."
+    "premise": "As the government demands his armor, Tony Stark faces a rival inventor with a family grudge.",
+    "storyYear": 2010
   },
   {
     "id": "tt0800080",
@@ -53,7 +61,8 @@
     "format": "Film",
     "year": 2008,
     "poster": "0800080.webp",
-    "premise": "Bruce Banner searches for a cure while a military manhunt threatens to unleash the giant he keeps inside."
+    "premise": "Bruce Banner searches for a cure while a military manhunt threatens to unleash the giant he keeps inside.",
+    "storyYear": 2010
   },
   {
     "id": "tt2011109",
@@ -61,7 +70,8 @@
     "format": "Short",
     "year": 2011,
     "poster": "2011109.webp",
-    "premise": "On a drive to New Mexico, Agent Coulson stops for snacks just as two robbers enter the store."
+    "premise": "On a drive to New Mexico, Agent Coulson stops for snacks just as two robbers enter the store.",
+    "storyYear": 2010
   },
   {
     "id": "tt0800369",
@@ -69,7 +79,8 @@
     "format": "Film",
     "year": 2011,
     "poster": "0800369.webp",
-    "premise": "Banished to Earth without his powers, a headstrong Asgardian prince befriends an astrophysicist while his brother maneuvers for the throne."
+    "premise": "Banished to Earth without his powers, a headstrong Asgardian prince befriends an astrophysicist while his brother maneuvers for the throne.",
+    "storyYear": 2010
   },
   {
     "id": "tt2011118",
@@ -77,7 +88,8 @@
     "format": "Short",
     "year": 2011,
     "poster": "2011118.webp",
-    "premise": "Over coffee, two S.H.I.E.L.D. agents devise a diplomatic visit they hope will go spectacularly wrong."
+    "premise": "Over coffee, two S.H.I.E.L.D. agents devise a diplomatic visit they hope will go spectacularly wrong.",
+    "storyYear": 2011
   },
   {
     "id": "tt0848228",
@@ -85,7 +97,8 @@
     "format": "Film",
     "year": 2012,
     "poster": "0848228.webp",
-    "premise": "Nick Fury assembles six reluctant allies when Loki arrives on Earth with plans for an alien invasion."
+    "premise": "Nick Fury assembles six reluctant allies when Loki arrives on Earth with plans for an alien invasion.",
+    "storyYear": 2012
   },
   {
     "id": "tt2247732",
@@ -93,7 +106,8 @@
     "format": "Short",
     "year": 2012,
     "poster": "2247732.webp",
-    "premise": "A couple finds a working alien weapon in the wreckage of New York and sees a way out of debt."
+    "premise": "A couple finds a working alien weapon in the wreckage of New York and sees a way out of debt.",
+    "storyYear": 2012
   },
   {
     "id": "tt1981115",
@@ -101,7 +115,8 @@
     "format": "Film",
     "year": 2013,
     "poster": "1981115.webp",
-    "premise": "Jane Foster's discovery draws an ancient enemy to Asgard and forces Thor to seek help from Loki."
+    "premise": "Jane Foster's discovery draws an ancient enemy to Asgard and forces Thor to seek help from Loki.",
+    "storyYear": 2013
   },
   {
     "id": "tt1300854",
@@ -109,7 +124,8 @@
     "format": "Film",
     "year": 2013,
     "poster": "1300854.webp",
-    "premise": "Haunted by the battle of New York, Tony Stark investigates a string of explosions with few of his usual resources."
+    "premise": "Haunted by the battle of New York, Tony Stark investigates a string of explosions with few of his usual resources.",
+    "storyYear": 2013
   },
   {
     "id": "tt3438640",
@@ -117,7 +133,8 @@
     "format": "Short",
     "year": 2014,
     "poster": "3438640.webp",
-    "premise": "A documentary filmmaker visits imprisoned actor Trevor Slattery to ask about his most notorious role."
+    "premise": "A documentary filmmaker visits imprisoned actor Trevor Slattery to ask about his most notorious role.",
+    "storyYear": 2014
   },
   {
     "id": "tt1843866",
@@ -125,7 +142,8 @@
     "format": "Film",
     "year": 2014,
     "poster": "1843866.webp",
-    "premise": "Steve Rogers and Natasha Romanoff uncover a conspiracy in Washington while a masked assassin closes in."
+    "premise": "Steve Rogers and Natasha Romanoff uncover a conspiracy in Washington while a masked assassin closes in.",
+    "storyYear": 2014
   },
   {
     "id": "tt2015381",
@@ -133,7 +151,8 @@
     "format": "Film",
     "year": 2014,
     "poster": "2015381.webp",
-    "premise": "A stolen orb brings five galactic misfits together and puts a warlord on their trail."
+    "premise": "A stolen orb brings five galactic misfits together and puts a warlord on their trail.",
+    "storyYear": 2014
   },
   {
     "id": "tt3896198",
@@ -141,7 +160,8 @@
     "format": "Film",
     "year": 2017,
     "poster": "3896198.webp",
-    "premise": "On the run from an angry client, Peter Quill meets a stranger who claims to be his father."
+    "premise": "On the run from an angry client, Peter Quill meets a stranger who claims to be his father.",
+    "storyYear": 2014
   },
   {
     "id": "tt13623148-s1",
@@ -149,7 +169,8 @@
     "format": "TV series",
     "year": 2022,
     "poster": "13623148.webp",
-    "premise": "Baby Groot explores life aboard the Guardians' ship and finds trouble on worlds built for bigger travelers."
+    "premise": "Baby Groot explores life aboard the Guardians' ship and finds trouble on worlds built for bigger travelers.",
+    "storyYear": 2014
   },
   {
     "id": "tt13623148-s2",
@@ -157,7 +178,8 @@
     "format": "TV series",
     "year": 2023,
     "poster": "13623148.webp",
-    "premise": "Groot tries his hand at raising a hatchling, hunting for treats, and exploring an ancient temple."
+    "premise": "Groot tries his hand at raising a hatchling, hunting for treats, and exploring an ancient temple.",
+    "storyYear": 2014
   },
   {
     "id": "tt3322312-s1",
@@ -165,7 +187,8 @@
     "format": "TV series",
     "year": 2015,
     "poster": "3322312.webp",
-    "premise": "Blind lawyer Matt Murdock spends his nights fighting a criminal network reshaping Hell's Kitchen."
+    "premise": "Blind lawyer Matt Murdock spends his nights fighting a criminal network reshaping Hell's Kitchen.",
+    "storyYear": 2015
   },
   {
     "id": "tt2357547-s1",
@@ -173,7 +196,8 @@
     "format": "TV series",
     "year": 2015,
     "poster": "2357547.webp",
-    "premise": "A missing-person case brings a New York private investigator back into the orbit of a man who can control minds."
+    "premise": "A missing-person case brings a New York private investigator back into the orbit of a man who can control minds.",
+    "storyYear": 2015
   },
   {
     "id": "tt2395427",
@@ -181,7 +205,8 @@
     "format": "Film",
     "year": 2015,
     "poster": "2395427.webp",
-    "premise": "Tony Stark and Bruce Banner's attempt to automate Earth's defense gives rise to an intelligence with its own idea of peace."
+    "premise": "Tony Stark and Bruce Banner's attempt to automate Earth's defense gives rise to an intelligence with its own idea of peace.",
+    "storyYear": 2015
   },
   {
     "id": "tt0478970",
@@ -189,7 +214,8 @@
     "format": "Film",
     "year": 2015,
     "poster": "0478970.webp",
-    "premise": "Fresh out of prison, Scott Lang gets a shot at redemption through a heist that requires shrinking to insect size."
+    "premise": "Fresh out of prison, Scott Lang gets a shot at redemption through a heist that requires shrinking to insect size.",
+    "storyYear": 2015
   },
   {
     "id": "tt3322312-s2",
@@ -197,7 +223,8 @@
     "format": "TV series",
     "year": 2016,
     "poster": "3322312.webp",
-    "premise": "A lethal vigilante and an old flame challenge Matt's convictions as violence spreads through Hell's Kitchen."
+    "premise": "A lethal vigilante and an old flame challenge Matt's convictions as violence spreads through Hell's Kitchen.",
+    "storyYear": 2015
   },
   {
     "id": "tt3322314-s1",
@@ -205,7 +232,8 @@
     "format": "TV series",
     "year": 2016,
     "poster": "3322314.webp",
-    "premise": "A quiet man with unbreakable skin is drawn into a struggle over who controls Harlem."
+    "premise": "A quiet man with unbreakable skin is drawn into a struggle over who controls Harlem.",
+    "storyYear": 2015
   },
   {
     "id": "tt3322310-s1",
@@ -213,7 +241,8 @@
     "format": "TV series",
     "year": 2017,
     "poster": "3322310.webp",
-    "premise": "Long presumed dead, Danny Rand returns to New York to reclaim his family business and confront an ancient enemy."
+    "premise": "Long presumed dead, Danny Rand returns to New York to reclaim his family business and confront an ancient enemy.",
+    "storyYear": 2016
   },
   {
     "id": "tt4230076",
@@ -221,7 +250,8 @@
     "format": "TV series",
     "year": 2017,
     "poster": "4230076.webp",
-    "premise": "Four New York heroes follow separate investigations to the same underground threat."
+    "premise": "Four New York heroes follow separate investigations to the same underground threat.",
+    "storyYear": 2016
   },
   {
     "id": "tt3498820",
@@ -229,7 +259,8 @@
     "format": "Film",
     "year": 2016,
     "poster": "3498820.webp",
-    "premise": "A proposal to place the Avengers under international oversight divides Steve Rogers and Tony Stark over whom they can trust."
+    "premise": "A proposal to place the Avengers under international oversight divides Steve Rogers and Tony Stark over whom they can trust.",
+    "storyYear": 2016
   },
   {
     "id": "tt3480822",
@@ -237,7 +268,8 @@
     "format": "Film",
     "year": 2021,
     "poster": "3480822.webp",
-    "premise": "On the run, Natasha Romanoff reunites with her estranged spy family to confront the program that trained her."
+    "premise": "On the run, Natasha Romanoff reunites with her estranged spy family to confront the program that trained her.",
+    "storyYear": 2016
   },
   {
     "id": "tt1825683",
@@ -245,7 +277,8 @@
     "format": "Film",
     "year": 2018,
     "poster": "1825683.webp",
-    "premise": "T'Challa returns home to rule Wakanda, where a challenger questions the kingdom's long isolation."
+    "premise": "T'Challa returns home to rule Wakanda, where a challenger questions the kingdom's long isolation.",
+    "storyYear": 2016
   },
   {
     "id": "tt2250912",
@@ -253,7 +286,8 @@
     "format": "Film",
     "year": 2017,
     "poster": "2250912.webp",
-    "premise": "Between classes in Queens, Peter Parker tracks a dealer selling weapons salvaged from alien technology."
+    "premise": "Between classes in Queens, Peter Parker tracks a dealer selling weapons salvaged from alien technology.",
+    "storyYear": 2016
   },
   {
     "id": "tt5675620-s1",
@@ -261,7 +295,8 @@
     "format": "TV series",
     "year": 2017,
     "poster": "5675620.webp",
-    "premise": "Frank Castle joins a former intelligence analyst to uncover the conspiracy behind his family's murder."
+    "premise": "Frank Castle joins a former intelligence analyst to uncover the conspiracy behind his family's murder.",
+    "storyYear": 2016
   },
   {
     "id": "tt1211837",
@@ -269,7 +304,9 @@
     "format": "Film",
     "year": 2016,
     "poster": "1211837.webp",
-    "premise": "A surgeon desperate to repair his injured hands travels to Kathmandu and becomes a student of the mystic arts."
+    "premise": "A surgeon desperate to repair his injured hands travels to Kathmandu and becomes a student of the mystic arts.",
+    "storyYear": 2016,
+    "setting": "2016–2017"
   },
   {
     "id": "tt2357547-s2",
@@ -277,7 +314,8 @@
     "format": "TV series",
     "year": 2018,
     "poster": "2357547.webp",
-    "premise": "Jessica digs into the experiments that gave her powers as others connected to the project turn up dead."
+    "premise": "Jessica digs into the experiments that gave her powers as others connected to the project turn up dead.",
+    "storyYear": 2017
   },
   {
     "id": "tt3322314-s2",
@@ -285,7 +323,8 @@
     "format": "TV series",
     "year": 2018,
     "poster": "3322314.webp",
-    "premise": "Luke's newfound celebrity offers little protection when a newcomer comes to Harlem to settle an old score."
+    "premise": "Luke's newfound celebrity offers little protection when a newcomer comes to Harlem to settle an old score.",
+    "storyYear": 2017
   },
   {
     "id": "tt3322310-s2",
@@ -293,7 +332,8 @@
     "format": "TV series",
     "year": 2018,
     "poster": "3322310.webp",
-    "premise": "Danny and Colleen try to keep peace in Chinatown as a rival lays claim to the Iron Fist."
+    "premise": "Danny and Colleen try to keep peace in Chinatown as a rival lays claim to the Iron Fist.",
+    "storyYear": 2017
   },
   {
     "id": "tt3322312-s3",
@@ -301,7 +341,8 @@
     "format": "TV series",
     "year": 2018,
     "poster": "3322312.webp",
-    "premise": "Recovering in secret, Matt learns that Wilson Fisk has made a deal with the FBI."
+    "premise": "Recovering in secret, Matt learns that Wilson Fisk has made a deal with the FBI.",
+    "storyYear": 2017
   },
   {
     "id": "tt3501632",
@@ -309,7 +350,8 @@
     "format": "Film",
     "year": 2017,
     "poster": "3501632.webp",
-    "premise": "Stranded on a gladiator planet, Thor must find a way home before the goddess of death destroys Asgard."
+    "premise": "Stranded on a gladiator planet, Thor must find a way home before the goddess of death destroys Asgard.",
+    "storyYear": 2017
   },
   {
     "id": "tt5675620-s2",
@@ -317,7 +359,8 @@
     "format": "TV series",
     "year": 2019,
     "poster": "5675620.webp",
-    "premise": "Frank's quiet life on the road ends when he intervenes to protect a teenager from hired killers."
+    "premise": "Frank's quiet life on the road ends when he intervenes to protect a teenager from hired killers.",
+    "storyYear": 2018
   },
   {
     "id": "tt2357547-s3",
@@ -325,7 +368,8 @@
     "format": "TV series",
     "year": 2019,
     "poster": "2357547.webp",
-    "premise": "Jessica and Trish pursue a calculating killer who believes people with powers are frauds."
+    "premise": "Jessica and Trish pursue a calculating killer who believes people with powers are frauds.",
+    "storyYear": 2018
   },
   {
     "id": "tt5095030",
@@ -333,7 +377,8 @@
     "format": "Film",
     "year": 2018,
     "poster": "5095030.webp",
-    "premise": "Under house arrest, Scott Lang gets pulled into Hope and Hank's risky search for a way into the Quantum Realm."
+    "premise": "Under house arrest, Scott Lang gets pulled into Hope and Hank's risky search for a way into the Quantum Realm.",
+    "storyYear": 2018
   },
   {
     "id": "tt4154756",
@@ -341,7 +386,8 @@
     "format": "Film",
     "year": 2018,
     "poster": "4154756.webp",
-    "premise": "The Avengers and their allies race across Earth and space to keep six Infinity Stones out of Thanos's hands."
+    "premise": "The Avengers and their allies race across Earth and space to keep six Infinity Stones out of Thanos's hands.",
+    "storyYear": 2018
   },
   {
     "id": "tt4154796",
@@ -349,7 +395,8 @@
     "format": "Film",
     "year": 2019,
     "poster": "4154796.webp",
-    "premise": "In the wake of devastating losses, the surviving Avengers regroup around a slim chance to undo the damage."
+    "premise": "In the wake of devastating losses, the surviving Avengers regroup around a slim chance to undo the damage.",
+    "storyYear": 2023
   },
   {
     "id": "tt9140554-s1",
@@ -357,7 +404,9 @@
     "format": "TV series",
     "year": 2021,
     "poster": "9140554.webp",
-    "premise": "An escaped Loki is recruited by an agency that polices time to track a fugitive with familiar tricks."
+    "premise": "An escaped Loki is recruited by an agency that polices time to track a fugitive with familiar tricks.",
+    "storyYear": null,
+    "setting": "Outside time"
   },
   {
     "id": "tt10168312-s1",
@@ -365,7 +414,9 @@
     "format": "TV series",
     "year": 2021,
     "poster": "10168312.webp",
-    "premise": "The Watcher visits alternate worlds where a single choice sends familiar heroes down different paths."
+    "premise": "The Watcher visits alternate worlds where a single choice sends familiar heroes down different paths.",
+    "storyYear": null,
+    "setting": "Multiple timelines"
   },
   {
     "id": "tt16027014",
@@ -373,7 +424,9 @@
     "format": "TV series",
     "year": 2025,
     "poster": "16027014.webp",
-    "premise": "A band of survivors crosses an America overrun by the undead, including some of Earth's most powerful heroes."
+    "premise": "A band of survivors crosses an America overrun by the undead, including some of Earth's most powerful heroes.",
+    "storyYear": 2023,
+    "setting": "Alternate Earth"
   },
   {
     "id": "tt9140560",
@@ -381,7 +434,8 @@
     "format": "TV series",
     "year": 2021,
     "poster": "9140560.webp",
-    "premise": "Wanda and Vision settle into suburban life, where the decades change and the neighbors rarely ask why."
+    "premise": "Wanda and Vision settle into suburban life, where the decades change and the neighbors rarely ask why.",
+    "storyYear": 2023
   },
   {
     "id": "tt9376612",
@@ -389,7 +443,8 @@
     "format": "Film",
     "year": 2021,
     "poster": "9376612.webp",
-    "premise": "A San Francisco valet must face the martial arts dynasty he left behind when his father's agents come looking for him."
+    "premise": "A San Francisco valet must face the martial arts dynasty he left behind when his father's agents come looking for him.",
+    "storyYear": 2024
   },
   {
     "id": "tt9208876",
@@ -397,7 +452,8 @@
     "format": "TV series",
     "year": 2021,
     "poster": "9208876.webp",
-    "premise": "Sam Wilson and Bucky Barnes investigate a growing militant movement as the country names a new Captain America."
+    "premise": "Sam Wilson and Bucky Barnes investigate a growing militant movement as the country names a new Captain America.",
+    "storyYear": 2024
   },
   {
     "id": "tt6320628",
@@ -405,7 +461,8 @@
     "format": "Film",
     "year": 2019,
     "poster": "6320628.webp",
-    "premise": "Peter's school trip across Europe is interrupted by Nick Fury and a mysterious hero battling elemental creatures."
+    "premise": "Peter's school trip across Europe is interrupted by Nick Fury and a mysterious hero battling elemental creatures.",
+    "storyYear": 2024
   },
   {
     "id": "tt9032400",
@@ -413,7 +470,8 @@
     "format": "Film",
     "year": 2021,
     "poster": "9032400.webp",
-    "premise": "Ancient protectors living among humans reunite when the creatures they once hunted return."
+    "premise": "Ancient protectors living among humans reunite when the creatures they once hunted return.",
+    "storyYear": 2024
   },
   {
     "id": "tt10872600",
@@ -421,7 +479,8 @@
     "format": "Film",
     "year": 2021,
     "poster": "10872600.webp",
-    "premise": "Peter asks Doctor Strange to restore his anonymity, opening the door to visitors from other universes."
+    "premise": "Peter asks Doctor Strange to restore his anonymity, opening the door to visitors from other universes.",
+    "storyYear": 2024
   },
   {
     "id": "tt9419884",
@@ -429,7 +488,8 @@
     "format": "Film",
     "year": 2022,
     "poster": "9419884.webp",
-    "premise": "Strange protects a teenager who can cross universes from a pursuer determined to take her power."
+    "premise": "Strange protects a teenager who can cross universes from a pursuer determined to take her power.",
+    "storyYear": 2024
   },
   {
     "id": "tt10160804",
@@ -437,7 +497,8 @@
     "format": "TV series",
     "year": 2021,
     "poster": "10160804.webp",
-    "premise": "Clint Barton teams up with young archer Kate Bishop to untangle a New York gang feud before Christmas."
+    "premise": "Clint Barton teams up with young archer Kate Bishop to untangle a New York gang feud before Christmas.",
+    "storyYear": 2024
   },
   {
     "id": "tt10234724",
@@ -445,7 +506,8 @@
     "format": "TV series",
     "year": 2022,
     "poster": "10234724.webp",
-    "premise": "A museum gift shop worker investigates gaps in his memory and discovers a connection to an Egyptian moon god."
+    "premise": "A museum gift shop worker investigates gaps in his memory and discovers a connection to an Egyptian moon god.",
+    "storyYear": 2025
   },
   {
     "id": "tt9114286",
@@ -453,7 +515,8 @@
     "format": "Film",
     "year": 2022,
     "poster": "9114286.webp",
-    "premise": "As Wakanda mourns its king, a race for vibranium brings its leaders into conflict with a hidden undersea nation."
+    "premise": "As Wakanda mourns its king, a race for vibranium brings its leaders into conflict with a hidden undersea nation.",
+    "storyYear": 2025
   },
   {
     "id": "tt13966962",
@@ -461,7 +524,8 @@
     "format": "TV series",
     "year": 2024,
     "poster": "13966962.webp",
-    "premise": "Pursued by her former criminal organization, Maya Lopez returns to Oklahoma and reconnects with her Choctaw family."
+    "premise": "Pursued by her former criminal organization, Maya Lopez returns to Oklahoma and reconnects with her Choctaw family.",
+    "storyYear": 2025
   },
   {
     "id": "tt10857160",
@@ -469,7 +533,8 @@
     "format": "TV series",
     "year": 2022,
     "poster": "10857160.webp",
-    "premise": "Lawyer Jennifer Walters takes on superhuman clients while learning to live with a transformation of her own."
+    "premise": "Lawyer Jennifer Walters takes on superhuman clients while learning to live with a transformation of her own.",
+    "storyYear": 2025
   },
   {
     "id": "tt10857164",
@@ -477,7 +542,8 @@
     "format": "TV series",
     "year": 2022,
     "poster": "10857164.webp",
-    "premise": "A family heirloom gives Jersey City teenager and Avengers fan Kamala Khan powers tied to her family's past."
+    "premise": "A family heirloom gives Jersey City teenager and Avengers fan Kamala Khan powers tied to her family's past.",
+    "storyYear": 2025
   },
   {
     "id": "tt10648342",
@@ -485,7 +551,8 @@
     "format": "Film",
     "year": 2022,
     "poster": "10648342.webp",
-    "premise": "Thor reunites with Jane Foster, who now wields his old hammer, to stop a killer hunting gods."
+    "premise": "Thor reunites with Jane Foster, who now wields his old hammer, to stop a killer hunting gods.",
+    "storyYear": 2025
   },
   {
     "id": "tt13623126",
@@ -493,7 +560,8 @@
     "format": "TV series",
     "year": 2025,
     "poster": "13623126.webp",
-    "premise": "Back in Chicago, inventor Riri Williams funds her next suit of armor through a risky alliance with a hooded thief."
+    "premise": "Back in Chicago, inventor Riri Williams funds her next suit of armor through a risky alliance with a hooded thief.",
+    "storyYear": 2025
   },
   {
     "id": "tt15318872",
@@ -501,7 +569,9 @@
     "format": "Special",
     "year": 2022,
     "poster": "15318872.webp",
-    "premise": "Monster hunters gather at a moonlit estate to compete for a powerful relic in a deadly hunt."
+    "premise": "Monster hunters gather at a moonlit estate to compete for a powerful relic in a deadly hunt.",
+    "storyYear": null,
+    "setting": "Year unconfirmed"
   },
   {
     "id": "tt13623136",
@@ -509,7 +579,8 @@
     "format": "Special",
     "year": 2022,
     "poster": "13623136.webp",
-    "premise": "Hoping to cheer up Peter Quill, Mantis and Drax head to Hollywood for an unusual Christmas gift."
+    "premise": "Hoping to cheer up Peter Quill, Mantis and Drax head to Hollywood for an unusual Christmas gift.",
+    "storyYear": 2025
   },
   {
     "id": "tt10954600",
@@ -517,7 +588,8 @@
     "format": "Film",
     "year": 2023,
     "poster": "10954600.webp",
-    "premise": "Scott, Hope, and their family are drawn into the Quantum Realm, where an exiled conqueror needs their help."
+    "premise": "Scott, Hope, and their family are drawn into the Quantum Realm, where an exiled conqueror needs their help.",
+    "storyYear": 2026
   },
   {
     "id": "tt6791350",
@@ -525,7 +597,8 @@
     "format": "Film",
     "year": 2023,
     "poster": "6791350.webp",
-    "premise": "A desperate mission to save Rocket takes the Guardians back to the experiments that shaped his early life."
+    "premise": "A desperate mission to save Rocket takes the Guardians back to the experiments that shaped his early life.",
+    "storyYear": 2026
   },
   {
     "id": "tt13157618",
@@ -533,7 +606,8 @@
     "format": "TV series",
     "year": 2023,
     "poster": "13157618.webp",
-    "premise": "Nick Fury returns to Earth to investigate a faction of shapeshifting Skrulls infiltrating world governments."
+    "premise": "Nick Fury returns to Earth to investigate a faction of shapeshifting Skrulls infiltrating world governments.",
+    "storyYear": 2026
   },
   {
     "id": "tt10676048",
@@ -541,7 +615,8 @@
     "format": "Film",
     "year": 2023,
     "poster": "10676048.webp",
-    "premise": "Carol Danvers, Monica Rambeau, and Kamala Khan begin swapping places whenever they use their powers."
+    "premise": "Carol Danvers, Monica Rambeau, and Kamala Khan begin swapping places whenever they use their powers.",
+    "storyYear": 2026
   },
   {
     "id": "tt9140554-s2",
@@ -549,7 +624,9 @@
     "format": "TV series",
     "year": 2023,
     "poster": "9140554.webp",
-    "premise": "Slipping uncontrollably through time, Loki races with Mobius to keep the branching timelines from overwhelming the TVA."
+    "premise": "Slipping uncontrollably through time, Loki races with Mobius to keep the branching timelines from overwhelming the TVA.",
+    "storyYear": null,
+    "setting": "Outside time"
   },
   {
     "id": "tt10168312-s2",
@@ -557,7 +634,9 @@
     "format": "TV series",
     "year": 2023,
     "poster": "10168312.webp",
-    "premise": "The Watcher follows new paths through the multiverse, from a cosmic racing circuit to a royal court in 1602."
+    "premise": "The Watcher follows new paths through the multiverse, from a cosmic racing circuit to a royal court in 1602.",
+    "storyYear": null,
+    "setting": "Multiple timelines"
   },
   {
     "id": "tt6263850",
@@ -565,7 +644,9 @@
     "format": "Film",
     "year": 2024,
     "poster": "6263850.webp",
-    "premise": "To save his world, Wade Wilson recruits a reluctant Wolverine for a trip through the discarded corners of the multiverse."
+    "premise": "To save his world, Wade Wilson recruits a reluctant Wolverine for a trip through the discarded corners of the multiverse.",
+    "storyYear": 2024,
+    "setting": "Earth-10005"
   },
   {
     "id": "tt15571732",
@@ -573,7 +654,8 @@
     "format": "TV series",
     "year": 2024,
     "poster": "15571732.webp",
-    "premise": "Stripped of her powers, Agatha Harkness gathers a makeshift coven to face the trials of the Witches' Road."
+    "premise": "Stripped of her powers, Agatha Harkness gathers a makeshift coven to face the trials of the Witches' Road.",
+    "storyYear": 2026
   },
   {
     "id": "tt10168312-s3",
@@ -581,7 +663,9 @@
     "format": "TV series",
     "year": 2024,
     "poster": "10168312.webp",
-    "premise": "Unlikely teams of heroes take on giant monsters and cosmic threats as the Watcher faces scrutiny from his peers."
+    "premise": "Unlikely teams of heroes take on giant monsters and cosmic threats as the Watcher faces scrutiny from his peers.",
+    "storyYear": null,
+    "setting": "Multiple timelines"
   },
   {
     "id": "tt18923754-s1",
@@ -589,7 +673,9 @@
     "format": "TV series",
     "year": 2025,
     "poster": "18923754.webp",
-    "premise": "Matt Murdock builds a new law practice while Wilson Fisk pursues power through New York politics."
+    "premise": "Matt Murdock builds a new law practice while Wilson Fisk pursues power through New York politics.",
+    "storyYear": 2027,
+    "setting": "2026–2027"
   },
   {
     "id": "tt14513804",
@@ -597,7 +683,8 @@
     "format": "Film",
     "year": 2025,
     "poster": "14513804.webp",
-    "premise": "Captain America Sam Wilson investigates an attack on the president that threatens to ignite an international conflict."
+    "premise": "Captain America Sam Wilson investigates an attack on the president that threatens to ignite an international conflict.",
+    "storyYear": 2027
   },
   {
     "id": "tt20969586",
@@ -605,7 +692,8 @@
     "format": "Film",
     "year": 2025,
     "poster": "20969586.webp",
-    "premise": "A group of covert operatives sent to the same kill zone must figure out who wants them erased."
+    "premise": "A group of covert operatives sent to the same kill zone must figure out who wants them erased.",
+    "storyYear": 2027
   },
   {
     "id": "tt10676052",
@@ -613,7 +701,9 @@
     "format": "Film",
     "year": 2025,
     "poster": "10676052.webp",
-    "premise": "On a retro-futuristic Earth, a family of explorers faces a cosmic being who consumes entire planets."
+    "premise": "On a retro-futuristic Earth, a family of explorers faces a cosmic being who consumes entire planets.",
+    "storyYear": 1964,
+    "setting": "Earth-828"
   },
   {
     "id": "tt21066182",
@@ -621,7 +711,9 @@
     "format": "TV series",
     "year": 2026,
     "poster": "21066182.webp",
-    "premise": "Aspiring actor Simon Williams befriends veteran Trevor Slattery as both chase roles in a superhero remake."
+    "premise": "Aspiring actor Simon Williams befriends veteran Trevor Slattery as both chase roles in a superhero remake.",
+    "storyYear": 2026,
+    "setting": "Approx. · 2025–2027"
   },
   {
     "id": "tt18923754-s2",
@@ -629,7 +721,8 @@
     "format": "TV series",
     "year": 2026,
     "poster": "18923754.webp",
-    "premise": "With Mayor Fisk tightening his grip on New York, Matt gathers allies to resist his crackdown on vigilantes."
+    "premise": "With Mayor Fisk tightening his grip on New York, Matt gathers allies to resist his crackdown on vigilantes.",
+    "storyYear": 2027
   },
   {
     "id": "tt36042156",
@@ -637,7 +730,8 @@
     "format": "Special",
     "year": 2026,
     "poster": "36042156.webp",
-    "premise": "Frank Castle tries to find a purpose beyond revenge as an unexpected threat draws him back into the fight."
+    "premise": "Frank Castle tries to find a purpose beyond revenge as an unexpected threat draws him back into the fight.",
+    "storyYear": 2027
   },
   {
     "id": "tt23112594",
@@ -645,6 +739,7 @@
     "format": "TV series",
     "year": 2026,
     "poster": "23112594.webp",
-    "premise": "A rebuilt Vision searches for his identity as figures from his past return to challenge what he remembers."
+    "premise": "A rebuilt Vision searches for his identity as figures from his past return to challenge what he remembers.",
+    "storyYear": 2028
   }
 ]

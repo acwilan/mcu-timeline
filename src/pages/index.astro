@@ -10,13 +10,20 @@ import '../style.css'
 const art = import.meta.glob('../art/*.webp', { eager: true, import: 'default' })
 const ids = new Set()
 for (const entry of entries) {
-  if (!entry.id || ids.has(entry.id) || !entry.title.trim() || !entry.premise.trim() ||
+  if ((entry.storyYear !== null && !Number.isInteger(entry.storyYear)) || !entry.id || ids.has(entry.id) || !entry.title.trim() || !entry.premise.trim() ||
       !art['../art/' + entry.poster] || !Number.isInteger(entry.year) ||
       !['Film','TV series','Short','Special'].includes(entry.format)) {
     throw new Error('Invalid catalog entry: ' + entry.id)
   }
   ids.add(entry.id)
 }
+const groups = [...new Set(entries.map(e=>e.storyYear))]
+  .sort((a,b)=>(a ?? Infinity)-(b ?? Infinity))
+  .map(year=>({
+    label: year === null ? 'No fixed year' : year < 0 ? -year+' BCE' : String(year),
+    items: entries.filter(e=>e.storyYear===year)
+  }))
+const films = entries.filter(e=>e.format==='Film').length
 ---
 <!doctype html>
 <html lang="en">
@@ -26,6 +33,7 @@ for (const entry of entries) {
   <meta name="theme-color" content="#0c0e12"/>
   <meta name="description" content="Explore the Marvel Cinematic Universe in story order, with posters, spoiler-light premises and a films-only view."/>
   <title>MCU Timeline — Chronological Watch Guide</title>
+  <noscript><style is:inline>#total{display:none} body .timeline section[data-only-tv]{display:block} body .timeline li[data-film]{display:flex}</style></noscript>
 </head>
 <body id="top">
 <header>
@@ -33,7 +41,7 @@ for (const entry of entries) {
   <div class="wrap intro">
     <div class="eyebrow">Chronological watch guide</div>
     <h1>MCU <span>Timeline</span></h1>
-    <p>Follow the Marvel Cinematic Universe in story order.</p>
+    <p>Explore the Marvel Cinematic Universe by the year each story unfolds.</p>
   </div>
 </header>
 <main>
@@ -41,17 +49,28 @@ for (const entry of entries) {
     <div class="wrap controls">
       <div class="count" role="status">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v14M10 5h11M10 12h8M10 19h11"/>{[5,12,19].map(y=><circle cx="4" cy={y} r="1.5"/>)}</svg>
-        <span id="total">{entries.length} titles</span>
+        <span id="total">{films} films</span><noscript>{entries.length} titles</noscript>
       </div>
-      <label hidden>Include TV &amp; specials <input type="checkbox" role="switch" checked /></label>
+      <label hidden>Include TV &amp; specials <input type="checkbox" role="switch" autocomplete="off" /></label>
     </div>
   </div>
-  <ol class="wrap" role="list" aria-label="Chronological watch order">
-    {entries.map((entry,i)=>(
+  <div class="wrap timeline">
+  {groups.map(({label,items},g)=>(
+    <section aria-labelledby={'year-'+g} data-only-tv={!items.some(e=>e.format==='Film')?'yes':undefined}>
+      <div class="yearbar">
+        <h2 id={'year-'+g}>{label}</h2>
+        <div class="nav" hidden>
+          <span class="position" aria-live="polite"></span>
+          <button aria-label={'Previous title in '+label}>←</button>
+          <button aria-label={'Next title in '+label}>→</button>
+        </div>
+      </div>
+      <ol tabindex="0" role="list" aria-label={'Titles · '+label}>
+    {items.map((entry,i)=>(
       <li id={entry.id} data-film={String(entry.format==='Film')}>
-        <span class="number" aria-hidden="true">{String(i+1).padStart(2,'0')}</span>
+
         <article>
-          <Image class="poster" src={art['../art/'+entry.poster] as ImageMetadata} width={360} alt="" loading={i<3?'eager':'lazy'}/>
+          <Image class="poster" src={art['../art/'+entry.poster] as ImageMetadata} width={360} alt="" loading={g<4 && i===0?'eager':'lazy'}/>
           <div class="detail">
             <div class="meta">
               <span class="badge" data-kind={entry.format}>
@@ -62,41 +81,84 @@ for (const entry of entries) {
               </span>
               <span>Released {entry.year}</span>
             </div>
-            <h2>{entry.title}</h2>
+            <h3>{entry.title}</h3>
+            {entry.setting && <small>{entry.setting}</small>}
             <p>{entry.premise}</p>
           </div>
         </article>
       </li>
     ))}
-  </ol>
+      </ol>
+    </section>
+  ))}
+  </div>
 </main>
 <footer class="wrap">
   <a href="#top">↑ Back to top</a>
-  <p>Watch order from <a href="https://www.marvel.com/articles/movies/mcu-timeline-order-disney-plus">Marvel’s MCU timeline</a> · Reviewed December 4, 2026.</p>
+  <p>Catalog and order within each year from <a href="https://www.marvel.com/articles/movies/mcu-timeline-order-disney-plus">Marvel’s MCU timeline</a> · Reviewed December 5, 2026.</p>
+  <p>Years reflect the main story, excluding most flashbacks and end-credit scenes. Placements are approximate. Early films follow Marvel Studios’ official timeline book. See the <a href="https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline">story chronology and sources</a>.</p>
   <p>Independent fan guide. Artwork belongs to its respective owners. Posters via <a href="https://images.metahub.space/poster/medium/tt13968252/img">Metahub</a>, banner via <a href="https://image.tmdb.org/t/p/original/bOGkgRGdhrBYJSLpXaxhXVstddV.jpg">TMDB</a>.</p>
 </footer>
 <script>
   const toggle = document.querySelector('input')!
-  const rows = [...document.querySelectorAll('li')]
   const bar = document.querySelector('.bar')!
-  function update() {
-    // Keep the nearest surviving entry in view when filtering mid-list.
-    const edge = bar.getBoundingClientRect().bottom
-    const current = rows.findIndex(row => !row.hidden && row.getBoundingClientRect().bottom > edge)
-    const keep = (row: HTMLLIElement) => toggle.checked || row.dataset.film === 'true'
-    const anchor = current > 0 ? rows.slice(current).find(keep) : null
-    const offset = anchor === rows[current] && anchor ? anchor.getBoundingClientRect().top : edge
-    let count = 0
-    for (const row of rows) {
-      row.hidden = !keep(row)
-      if (!row.hidden) row.querySelector('.number')!.textContent = String(++count).padStart(2,'0')
+  const groups = [...document.querySelectorAll('section')].map(section=>{
+    const rail = section.querySelector('ol')!
+    const nav = section.querySelector<HTMLElement>('.nav')!
+    const [prev,next] = nav.querySelectorAll('button')
+    const position = nav.querySelector('span')!
+    const rows = [...rail.querySelectorAll('li')]
+    let visible = rows
+    function index() {
+      return visible.length < 2 ? 0 : Math.round(rail.scrollLeft / (visible[1].offsetLeft-visible[0].offsetLeft))
     }
-    document.querySelector('#total')!.textContent = count + ' titles'
-    if (anchor) window.scrollBy(0,anchor.getBoundingClientRect().top - offset)
+    function sync() {
+      if (visible.length < 2) return
+      const i = Math.max(0,Math.min(index(),visible.length-1))
+      const status = (i+1)+' / '+visible.length
+      if (position.textContent !== status) position.textContent = status
+      prev.disabled = i === 0
+      next.disabled = i === visible.length-1
+    }
+    function move(step:number) {
+      const target = visible[index()+step]
+      if (target) rail.scrollTo({left:target.offsetLeft,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+    }
+    prev.onclick = ()=>move(-1)
+    next.onclick = ()=>move(1)
+    rail.onkeydown = event=>{
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return
+      event.preventDefault()
+      move(event.key === 'ArrowRight'?1:-1)
+    }
+    rail.onscroll = sync
+    new ResizeObserver(sync).observe(rail)
+    return {section, current:()=>visible[index()], filter(previous?:HTMLLIElement) {
+      visible = rows.filter(row=>toggle.checked || row.dataset.film==='true')
+      nav.hidden = visible.length < 2
+      rail.tabIndex = nav.hidden ? -1 : 0
+      rail.classList.toggle('multiple',!nav.hidden)
+      rail.scrollLeft = previous && visible.includes(previous) ? previous.offsetLeft : 0
+      sync()
+      return visible.length
+    }}
+  })
+
+  function update(initial=false) {
+    const edge = bar.getBoundingClientRect().bottom
+    const anchor = !initial && window.scrollY > bar.offsetHeight &&
+      groups.find(({section})=>section.offsetHeight && section.getBoundingClientRect().bottom>edge &&
+        (toggle.checked || !section.dataset.onlyTv))
+    const offset = anchor ? Math.min(edge,anchor.section.getBoundingClientRect().top) : 0
+    const previous = initial ? [] : groups.map(g=>g.current())
+    document.body.classList.toggle('all',toggle.checked)
+    const count = groups.reduce((sum,g,i)=>sum+g.filter(previous[i]),0)
+    document.querySelector('#total')!.textContent = count + (toggle.checked?' titles':' films')
+    if (anchor && bar.getBoundingClientRect().top<=0) window.scrollBy(0,anchor.section.getBoundingClientRect().top-offset)
   }
   toggle.parentElement!.hidden = false
-  toggle.addEventListener('change', update)
-  if (!toggle.checked) update()
+  toggle.onchange = ()=>update()
+  update(true)
 </script>
 </body>
 </html>
