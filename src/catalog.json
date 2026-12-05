@@ -1,0 +1,650 @@
+[
+  {
+    "id": "tt13968252",
+    "title": "Eyes of Wakanda",
+    "format": "TV series",
+    "year": 2025,
+    "poster": "13968252.webp",
+    "premise": "Across centuries, Wakandan warriors venture beyond their hidden kingdom to recover vibranium artifacts that have fallen into foreign hands."
+  },
+  {
+    "id": "tt0458339",
+    "title": "Captain America: The First Avenger",
+    "format": "Film",
+    "year": 2011,
+    "poster": "0458339.webp",
+    "premise": "A frail Brooklyn volunteer becomes a super soldier and takes the fight to Hydra on the front lines of World War II."
+  },
+  {
+    "id": "tt3067038",
+    "title": "Agent Carter",
+    "format": "Short",
+    "year": 2013,
+    "poster": "3067038.webp",
+    "premise": "Stuck doing desk work after the war, Peggy Carter takes a late-night field assignment into her own hands."
+  },
+  {
+    "id": "tt4154664",
+    "title": "Captain Marvel",
+    "format": "Film",
+    "year": 2019,
+    "poster": "4154664.webp",
+    "premise": "A Kree warrior crash-lands on Earth in 1995, where a young Nick Fury helps her trace memories of another life."
+  },
+  {
+    "id": "tt0371746",
+    "title": "Iron Man",
+    "format": "Film",
+    "year": 2008,
+    "poster": "0371746.webp",
+    "premise": "Captured by militants using his own weapons, industrialist Tony Stark builds an armored escape suit and rethinks his legacy."
+  },
+  {
+    "id": "tt1228705",
+    "title": "Iron Man 2",
+    "format": "Film",
+    "year": 2010,
+    "poster": "1228705.webp",
+    "premise": "As the government demands his armor, Tony Stark faces a rival inventor with a family grudge."
+  },
+  {
+    "id": "tt0800080",
+    "title": "The Incredible Hulk",
+    "format": "Film",
+    "year": 2008,
+    "poster": "0800080.webp",
+    "premise": "Bruce Banner searches for a cure while a military manhunt threatens to unleash the giant he keeps inside."
+  },
+  {
+    "id": "tt2011109",
+    "title": "A Funny Thing Happened on the Way to Thor’s Hammer",
+    "format": "Short",
+    "year": 2011,
+    "poster": "2011109.webp",
+    "premise": "On a drive to New Mexico, Agent Coulson stops for snacks just as two robbers enter the store."
+  },
+  {
+    "id": "tt0800369",
+    "title": "Thor",
+    "format": "Film",
+    "year": 2011,
+    "poster": "0800369.webp",
+    "premise": "Banished to Earth without his powers, a headstrong Asgardian prince befriends an astrophysicist while his brother maneuvers for the throne."
+  },
+  {
+    "id": "tt2011118",
+    "title": "The Consultant",
+    "format": "Short",
+    "year": 2011,
+    "poster": "2011118.webp",
+    "premise": "Over coffee, two S.H.I.E.L.D. agents devise a diplomatic visit they hope will go spectacularly wrong."
+  },
+  {
+    "id": "tt0848228",
+    "title": "The Avengers",
+    "format": "Film",
+    "year": 2012,
+    "poster": "0848228.webp",
+    "premise": "Nick Fury assembles six reluctant allies when Loki arrives on Earth with plans for an alien invasion."
+  },
+  {
+    "id": "tt2247732",
+    "title": "Item 47",
+    "format": "Short",
+    "year": 2012,
+    "poster": "2247732.webp",
+    "premise": "A couple finds a working alien weapon in the wreckage of New York and sees a way out of debt."
+  },
+  {
+    "id": "tt1981115",
+    "title": "Thor: The Dark World",
+    "format": "Film",
+    "year": 2013,
+    "poster": "1981115.webp",
+    "premise": "Jane Foster's discovery draws an ancient enemy to Asgard and forces Thor to seek help from Loki."
+  },
+  {
+    "id": "tt1300854",
+    "title": "Iron Man 3",
+    "format": "Film",
+    "year": 2013,
+    "poster": "1300854.webp",
+    "premise": "Haunted by the battle of New York, Tony Stark investigates a string of explosions with few of his usual resources."
+  },
+  {
+    "id": "tt3438640",
+    "title": "All Hail the King",
+    "format": "Short",
+    "year": 2014,
+    "poster": "3438640.webp",
+    "premise": "A documentary filmmaker visits imprisoned actor Trevor Slattery to ask about his most notorious role."
+  },
+  {
+    "id": "tt1843866",
+    "title": "Captain America: The Winter Soldier",
+    "format": "Film",
+    "year": 2014,
+    "poster": "1843866.webp",
+    "premise": "Steve Rogers and Natasha Romanoff uncover a conspiracy in Washington while a masked assassin closes in."
+  },
+  {
+    "id": "tt2015381",
+    "title": "Guardians of the Galaxy",
+    "format": "Film",
+    "year": 2014,
+    "poster": "2015381.webp",
+    "premise": "A stolen orb brings five galactic misfits together and puts a warlord on their trail."
+  },
+  {
+    "id": "tt3896198",
+    "title": "Guardians of the Galaxy Vol. 2",
+    "format": "Film",
+    "year": 2017,
+    "poster": "3896198.webp",
+    "premise": "On the run from an angry client, Peter Quill meets a stranger who claims to be his father."
+  },
+  {
+    "id": "tt13623148-s1",
+    "title": "I Am Groot · Season 1",
+    "format": "TV series",
+    "year": 2022,
+    "poster": "13623148.webp",
+    "premise": "Baby Groot explores life aboard the Guardians' ship and finds trouble on worlds built for bigger travelers."
+  },
+  {
+    "id": "tt13623148-s2",
+    "title": "I Am Groot · Season 2",
+    "format": "TV series",
+    "year": 2023,
+    "poster": "13623148.webp",
+    "premise": "Groot tries his hand at raising a hatchling, hunting for treats, and exploring an ancient temple."
+  },
+  {
+    "id": "tt3322312-s1",
+    "title": "Daredevil · Season 1",
+    "format": "TV series",
+    "year": 2015,
+    "poster": "3322312.webp",
+    "premise": "Blind lawyer Matt Murdock spends his nights fighting a criminal network reshaping Hell's Kitchen."
+  },
+  {
+    "id": "tt2357547-s1",
+    "title": "Jessica Jones · Season 1",
+    "format": "TV series",
+    "year": 2015,
+    "poster": "2357547.webp",
+    "premise": "A missing-person case brings a New York private investigator back into the orbit of a man who can control minds."
+  },
+  {
+    "id": "tt2395427",
+    "title": "Avengers: Age of Ultron",
+    "format": "Film",
+    "year": 2015,
+    "poster": "2395427.webp",
+    "premise": "Tony Stark and Bruce Banner's attempt to automate Earth's defense gives rise to an intelligence with its own idea of peace."
+  },
+  {
+    "id": "tt0478970",
+    "title": "Ant-Man",
+    "format": "Film",
+    "year": 2015,
+    "poster": "0478970.webp",
+    "premise": "Fresh out of prison, Scott Lang gets a shot at redemption through a heist that requires shrinking to insect size."
+  },
+  {
+    "id": "tt3322312-s2",
+    "title": "Daredevil · Season 2",
+    "format": "TV series",
+    "year": 2016,
+    "poster": "3322312.webp",
+    "premise": "A lethal vigilante and an old flame challenge Matt's convictions as violence spreads through Hell's Kitchen."
+  },
+  {
+    "id": "tt3322314-s1",
+    "title": "Luke Cage · Season 1",
+    "format": "TV series",
+    "year": 2016,
+    "poster": "3322314.webp",
+    "premise": "A quiet man with unbreakable skin is drawn into a struggle over who controls Harlem."
+  },
+  {
+    "id": "tt3322310-s1",
+    "title": "Iron Fist · Season 1",
+    "format": "TV series",
+    "year": 2017,
+    "poster": "3322310.webp",
+    "premise": "Long presumed dead, Danny Rand returns to New York to reclaim his family business and confront an ancient enemy."
+  },
+  {
+    "id": "tt4230076",
+    "title": "The Defenders",
+    "format": "TV series",
+    "year": 2017,
+    "poster": "4230076.webp",
+    "premise": "Four New York heroes follow separate investigations to the same underground threat."
+  },
+  {
+    "id": "tt3498820",
+    "title": "Captain America: Civil War",
+    "format": "Film",
+    "year": 2016,
+    "poster": "3498820.webp",
+    "premise": "A proposal to place the Avengers under international oversight divides Steve Rogers and Tony Stark over whom they can trust."
+  },
+  {
+    "id": "tt3480822",
+    "title": "Black Widow",
+    "format": "Film",
+    "year": 2021,
+    "poster": "3480822.webp",
+    "premise": "On the run, Natasha Romanoff reunites with her estranged spy family to confront the program that trained her."
+  },
+  {
+    "id": "tt1825683",
+    "title": "Black Panther",
+    "format": "Film",
+    "year": 2018,
+    "poster": "1825683.webp",
+    "premise": "T'Challa returns home to rule Wakanda, where a challenger questions the kingdom's long isolation."
+  },
+  {
+    "id": "tt2250912",
+    "title": "Spider-Man: Homecoming",
+    "format": "Film",
+    "year": 2017,
+    "poster": "2250912.webp",
+    "premise": "Between classes in Queens, Peter Parker tracks a dealer selling weapons salvaged from alien technology."
+  },
+  {
+    "id": "tt5675620-s1",
+    "title": "The Punisher · Season 1",
+    "format": "TV series",
+    "year": 2017,
+    "poster": "5675620.webp",
+    "premise": "Frank Castle joins a former intelligence analyst to uncover the conspiracy behind his family's murder."
+  },
+  {
+    "id": "tt1211837",
+    "title": "Doctor Strange",
+    "format": "Film",
+    "year": 2016,
+    "poster": "1211837.webp",
+    "premise": "A surgeon desperate to repair his injured hands travels to Kathmandu and becomes a student of the mystic arts."
+  },
+  {
+    "id": "tt2357547-s2",
+    "title": "Jessica Jones · Season 2",
+    "format": "TV series",
+    "year": 2018,
+    "poster": "2357547.webp",
+    "premise": "Jessica digs into the experiments that gave her powers as others connected to the project turn up dead."
+  },
+  {
+    "id": "tt3322314-s2",
+    "title": "Luke Cage · Season 2",
+    "format": "TV series",
+    "year": 2018,
+    "poster": "3322314.webp",
+    "premise": "Luke's newfound celebrity offers little protection when a newcomer comes to Harlem to settle an old score."
+  },
+  {
+    "id": "tt3322310-s2",
+    "title": "Iron Fist · Season 2",
+    "format": "TV series",
+    "year": 2018,
+    "poster": "3322310.webp",
+    "premise": "Danny and Colleen try to keep peace in Chinatown as a rival lays claim to the Iron Fist."
+  },
+  {
+    "id": "tt3322312-s3",
+    "title": "Daredevil · Season 3",
+    "format": "TV series",
+    "year": 2018,
+    "poster": "3322312.webp",
+    "premise": "Recovering in secret, Matt learns that Wilson Fisk has made a deal with the FBI."
+  },
+  {
+    "id": "tt3501632",
+    "title": "Thor: Ragnarok",
+    "format": "Film",
+    "year": 2017,
+    "poster": "3501632.webp",
+    "premise": "Stranded on a gladiator planet, Thor must find a way home before the goddess of death destroys Asgard."
+  },
+  {
+    "id": "tt5675620-s2",
+    "title": "The Punisher · Season 2",
+    "format": "TV series",
+    "year": 2019,
+    "poster": "5675620.webp",
+    "premise": "Frank's quiet life on the road ends when he intervenes to protect a teenager from hired killers."
+  },
+  {
+    "id": "tt2357547-s3",
+    "title": "Jessica Jones · Season 3",
+    "format": "TV series",
+    "year": 2019,
+    "poster": "2357547.webp",
+    "premise": "Jessica and Trish pursue a calculating killer who believes people with powers are frauds."
+  },
+  {
+    "id": "tt5095030",
+    "title": "Ant-Man and the Wasp",
+    "format": "Film",
+    "year": 2018,
+    "poster": "5095030.webp",
+    "premise": "Under house arrest, Scott Lang gets pulled into Hope and Hank's risky search for a way into the Quantum Realm."
+  },
+  {
+    "id": "tt4154756",
+    "title": "Avengers: Infinity War",
+    "format": "Film",
+    "year": 2018,
+    "poster": "4154756.webp",
+    "premise": "The Avengers and their allies race across Earth and space to keep six Infinity Stones out of Thanos's hands."
+  },
+  {
+    "id": "tt4154796",
+    "title": "Avengers: Endgame",
+    "format": "Film",
+    "year": 2019,
+    "poster": "4154796.webp",
+    "premise": "In the wake of devastating losses, the surviving Avengers regroup around a slim chance to undo the damage."
+  },
+  {
+    "id": "tt9140554-s1",
+    "title": "Loki · Season 1",
+    "format": "TV series",
+    "year": 2021,
+    "poster": "9140554.webp",
+    "premise": "An escaped Loki is recruited by an agency that polices time to track a fugitive with familiar tricks."
+  },
+  {
+    "id": "tt10168312-s1",
+    "title": "What If…? · Season 1",
+    "format": "TV series",
+    "year": 2021,
+    "poster": "10168312.webp",
+    "premise": "The Watcher visits alternate worlds where a single choice sends familiar heroes down different paths."
+  },
+  {
+    "id": "tt16027014",
+    "title": "Marvel Zombies",
+    "format": "TV series",
+    "year": 2025,
+    "poster": "16027014.webp",
+    "premise": "A band of survivors crosses an America overrun by the undead, including some of Earth's most powerful heroes."
+  },
+  {
+    "id": "tt9140560",
+    "title": "WandaVision",
+    "format": "TV series",
+    "year": 2021,
+    "poster": "9140560.webp",
+    "premise": "Wanda and Vision settle into suburban life, where the decades change and the neighbors rarely ask why."
+  },
+  {
+    "id": "tt9376612",
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "format": "Film",
+    "year": 2021,
+    "poster": "9376612.webp",
+    "premise": "A San Francisco valet must face the martial arts dynasty he left behind when his father's agents come looking for him."
+  },
+  {
+    "id": "tt9208876",
+    "title": "The Falcon and the Winter Soldier",
+    "format": "TV series",
+    "year": 2021,
+    "poster": "9208876.webp",
+    "premise": "Sam Wilson and Bucky Barnes investigate a growing militant movement as the country names a new Captain America."
+  },
+  {
+    "id": "tt6320628",
+    "title": "Spider-Man: Far From Home",
+    "format": "Film",
+    "year": 2019,
+    "poster": "6320628.webp",
+    "premise": "Peter's school trip across Europe is interrupted by Nick Fury and a mysterious hero battling elemental creatures."
+  },
+  {
+    "id": "tt9032400",
+    "title": "Eternals",
+    "format": "Film",
+    "year": 2021,
+    "poster": "9032400.webp",
+    "premise": "Ancient protectors living among humans reunite when the creatures they once hunted return."
+  },
+  {
+    "id": "tt10872600",
+    "title": "Spider-Man: No Way Home",
+    "format": "Film",
+    "year": 2021,
+    "poster": "10872600.webp",
+    "premise": "Peter asks Doctor Strange to restore his anonymity, opening the door to visitors from other universes."
+  },
+  {
+    "id": "tt9419884",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "format": "Film",
+    "year": 2022,
+    "poster": "9419884.webp",
+    "premise": "Strange protects a teenager who can cross universes from a pursuer determined to take her power."
+  },
+  {
+    "id": "tt10160804",
+    "title": "Hawkeye",
+    "format": "TV series",
+    "year": 2021,
+    "poster": "10160804.webp",
+    "premise": "Clint Barton teams up with young archer Kate Bishop to untangle a New York gang feud before Christmas."
+  },
+  {
+    "id": "tt10234724",
+    "title": "Moon Knight",
+    "format": "TV series",
+    "year": 2022,
+    "poster": "10234724.webp",
+    "premise": "A museum gift shop worker investigates gaps in his memory and discovers a connection to an Egyptian moon god."
+  },
+  {
+    "id": "tt9114286",
+    "title": "Black Panther: Wakanda Forever",
+    "format": "Film",
+    "year": 2022,
+    "poster": "9114286.webp",
+    "premise": "As Wakanda mourns its king, a race for vibranium brings its leaders into conflict with a hidden undersea nation."
+  },
+  {
+    "id": "tt13966962",
+    "title": "Echo",
+    "format": "TV series",
+    "year": 2024,
+    "poster": "13966962.webp",
+    "premise": "Pursued by her former criminal organization, Maya Lopez returns to Oklahoma and reconnects with her Choctaw family."
+  },
+  {
+    "id": "tt10857160",
+    "title": "She-Hulk: Attorney at Law",
+    "format": "TV series",
+    "year": 2022,
+    "poster": "10857160.webp",
+    "premise": "Lawyer Jennifer Walters takes on superhuman clients while learning to live with a transformation of her own."
+  },
+  {
+    "id": "tt10857164",
+    "title": "Ms. Marvel",
+    "format": "TV series",
+    "year": 2022,
+    "poster": "10857164.webp",
+    "premise": "A family heirloom gives Jersey City teenager and Avengers fan Kamala Khan powers tied to her family's past."
+  },
+  {
+    "id": "tt10648342",
+    "title": "Thor: Love and Thunder",
+    "format": "Film",
+    "year": 2022,
+    "poster": "10648342.webp",
+    "premise": "Thor reunites with Jane Foster, who now wields his old hammer, to stop a killer hunting gods."
+  },
+  {
+    "id": "tt13623126",
+    "title": "Ironheart",
+    "format": "TV series",
+    "year": 2025,
+    "poster": "13623126.webp",
+    "premise": "Back in Chicago, inventor Riri Williams funds her next suit of armor through a risky alliance with a hooded thief."
+  },
+  {
+    "id": "tt15318872",
+    "title": "Werewolf By Night",
+    "format": "Special",
+    "year": 2022,
+    "poster": "15318872.webp",
+    "premise": "Monster hunters gather at a moonlit estate to compete for a powerful relic in a deadly hunt."
+  },
+  {
+    "id": "tt13623136",
+    "title": "The Guardians of the Galaxy Holiday Special",
+    "format": "Special",
+    "year": 2022,
+    "poster": "13623136.webp",
+    "premise": "Hoping to cheer up Peter Quill, Mantis and Drax head to Hollywood for an unusual Christmas gift."
+  },
+  {
+    "id": "tt10954600",
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "format": "Film",
+    "year": 2023,
+    "poster": "10954600.webp",
+    "premise": "Scott, Hope, and their family are drawn into the Quantum Realm, where an exiled conqueror needs their help."
+  },
+  {
+    "id": "tt6791350",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "format": "Film",
+    "year": 2023,
+    "poster": "6791350.webp",
+    "premise": "A desperate mission to save Rocket takes the Guardians back to the experiments that shaped his early life."
+  },
+  {
+    "id": "tt13157618",
+    "title": "Secret Invasion",
+    "format": "TV series",
+    "year": 2023,
+    "poster": "13157618.webp",
+    "premise": "Nick Fury returns to Earth to investigate a faction of shapeshifting Skrulls infiltrating world governments."
+  },
+  {
+    "id": "tt10676048",
+    "title": "The Marvels",
+    "format": "Film",
+    "year": 2023,
+    "poster": "10676048.webp",
+    "premise": "Carol Danvers, Monica Rambeau, and Kamala Khan begin swapping places whenever they use their powers."
+  },
+  {
+    "id": "tt9140554-s2",
+    "title": "Loki · Season 2",
+    "format": "TV series",
+    "year": 2023,
+    "poster": "9140554.webp",
+    "premise": "Slipping uncontrollably through time, Loki races with Mobius to keep the branching timelines from overwhelming the TVA."
+  },
+  {
+    "id": "tt10168312-s2",
+    "title": "What If…? · Season 2",
+    "format": "TV series",
+    "year": 2023,
+    "poster": "10168312.webp",
+    "premise": "The Watcher follows new paths through the multiverse, from a cosmic racing circuit to a royal court in 1602."
+  },
+  {
+    "id": "tt6263850",
+    "title": "Deadpool & Wolverine",
+    "format": "Film",
+    "year": 2024,
+    "poster": "6263850.webp",
+    "premise": "To save his world, Wade Wilson recruits a reluctant Wolverine for a trip through the discarded corners of the multiverse."
+  },
+  {
+    "id": "tt15571732",
+    "title": "Agatha All Along",
+    "format": "TV series",
+    "year": 2024,
+    "poster": "15571732.webp",
+    "premise": "Stripped of her powers, Agatha Harkness gathers a makeshift coven to face the trials of the Witches' Road."
+  },
+  {
+    "id": "tt10168312-s3",
+    "title": "What If…? · Season 3",
+    "format": "TV series",
+    "year": 2024,
+    "poster": "10168312.webp",
+    "premise": "Unlikely teams of heroes take on giant monsters and cosmic threats as the Watcher faces scrutiny from his peers."
+  },
+  {
+    "id": "tt18923754-s1",
+    "title": "Daredevil: Born Again · Season 1",
+    "format": "TV series",
+    "year": 2025,
+    "poster": "18923754.webp",
+    "premise": "Matt Murdock builds a new law practice while Wilson Fisk pursues power through New York politics."
+  },
+  {
+    "id": "tt14513804",
+    "title": "Captain America: Brave New World",
+    "format": "Film",
+    "year": 2025,
+    "poster": "14513804.webp",
+    "premise": "Captain America Sam Wilson investigates an attack on the president that threatens to ignite an international conflict."
+  },
+  {
+    "id": "tt20969586",
+    "title": "Thunderbolts*",
+    "format": "Film",
+    "year": 2025,
+    "poster": "20969586.webp",
+    "premise": "A group of covert operatives sent to the same kill zone must figure out who wants them erased."
+  },
+  {
+    "id": "tt10676052",
+    "title": "The Fantastic Four: First Steps",
+    "format": "Film",
+    "year": 2025,
+    "poster": "10676052.webp",
+    "premise": "On a retro-futuristic Earth, a family of explorers faces a cosmic being who consumes entire planets."
+  },
+  {
+    "id": "tt21066182",
+    "title": "Wonder Man",
+    "format": "TV series",
+    "year": 2026,
+    "poster": "21066182.webp",
+    "premise": "Aspiring actor Simon Williams befriends veteran Trevor Slattery as both chase roles in a superhero remake."
+  },
+  {
+    "id": "tt18923754-s2",
+    "title": "Daredevil: Born Again · Season 2",
+    "format": "TV series",
+    "year": 2026,
+    "poster": "18923754.webp",
+    "premise": "With Mayor Fisk tightening his grip on New York, Matt gathers allies to resist his crackdown on vigilantes."
+  },
+  {
+    "id": "tt36042156",
+    "title": "The Punisher: One Last Kill",
+    "format": "Special",
+    "year": 2026,
+    "poster": "36042156.webp",
+    "premise": "Frank Castle tries to find a purpose beyond revenge as an unexpected threat draws him back into the fight."
+  },
+  {
+    "id": "tt23112594",
+    "title": "VisionQuest",
+    "format": "TV series",
+    "year": 2026,
+    "poster": "23112594.webp",
+    "premise": "A rebuilt Vision searches for his identity as figures from his past return to challenge what he remembers."
+  }
+]
