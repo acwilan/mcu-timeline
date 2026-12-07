@@ -1,0 +1,21 @@
+---
+interface Props {
+  fallback?: boolean
+}
+
+const id = import.meta.env.PUBLIC_GTM_ID?.trim()
+if (id && !/^GTM-[A-Z0-9]+$/.test(id)) {
+  throw new Error('PUBLIC_GTM_ID must be a Google Tag Manager container ID (GTM-…).')
+}
+---
+{id && (Astro.props.fallback ? (
+  <noscript><iframe src={'https://www.googletagmanager.com/ns.html?id=' + id} height="0" width="0" hidden title="Google Tag Manager"></iframe></noscript>
+) : (
+  <Fragment>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+    </script>
+    <script is:inline async src={'https://www.googletagmanager.com/gtm.js?id=' + id}></script>
+  </Fragment>
+))}

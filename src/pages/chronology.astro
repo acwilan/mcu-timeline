@@ -3,6 +3,7 @@ import { Image } from 'astro:assets'
 import '@fontsource/barlow-condensed/latin-800.css'
 import '@fontsource-variable/dm-sans'
 import '@fontsource/ibm-plex-mono/latin-500.css'
+import TagManager from '../components/TagManager.astro'
 import SiteNav from '../components/SiteNav.astro'
 import { eventCount, sections, titles } from '../chronology.mjs'
 import hero from '../art/hero.jpg'
@@ -12,12 +13,14 @@ import '../style.css'
 <html lang="en">
 <head>
   <meta charset="utf-8" />
+  <TagManager />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="theme-color" content="#0c0e12" />
   <meta name="description" content="Trace the major events of the Marvel Cinematic Universe by story year, including flashbacks and alternate timelines." />
   <title>Event Chronology — MCU Timeline</title>
 </head>
 <body id="top">
+<TagManager fallback />
 <SiteNav current="chronology" />
 <header class="chronology-header">
   <Image class="hero" src={hero} width={1920} format="webp" alt="" loading="eager" fetchpriority="high" />
