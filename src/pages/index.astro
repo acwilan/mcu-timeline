@@ -6,6 +6,7 @@ import '@fontsource/ibm-plex-mono/latin-500.css'
 import TagManager from '../components/TagManager.astro'
 import SiteNav from '../components/SiteNav.astro'
 import entries from '../catalog.json'
+import favicon from '../art/favicon.png'
 import hero from '../art/hero.jpg'
 import '../style.css'
 
@@ -34,6 +35,7 @@ const films = entries.filter(e=>e.format==='Film').length
   <TagManager />
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <meta name="theme-color" content="#0c0e12"/>
+  <link rel="icon" type="image/png" sizes="64x64" href={favicon.src}/>
   <meta name="description" content="Explore the Marvel Cinematic Universe in story order, with posters, spoiler-light premises and a films-only view."/>
   <title>MCU Timeline — Chronological Watch Guide</title>
   <noscript><style is:inline>#total{display:none} body .timeline section[data-only-tv]{display:block} body .timeline li[data-film]{display:flex}</style></noscript>

@@ -6,6 +6,7 @@ import '@fontsource/ibm-plex-mono/latin-500.css'
 import TagManager from '../components/TagManager.astro'
 import SiteNav from '../components/SiteNav.astro'
 import { eventCount, sections, titles } from '../chronology.mjs'
+import favicon from '../art/favicon.png'
 import hero from '../art/hero.jpg'
 import '../style.css'
 ---
@@ -16,6 +17,7 @@ import '../style.css'
   <TagManager />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="theme-color" content="#0c0e12" />
+  <link rel="icon" type="image/png" sizes="64x64" href={favicon.src} />
   <meta name="description" content="Trace the major events of the Marvel Cinematic Universe by story year, including flashbacks and alternate timelines." />
   <title>Event Chronology — MCU Timeline</title>
 </head>
